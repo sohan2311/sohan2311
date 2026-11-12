@@ -34,7 +34,7 @@ const sohan = {
         databases: ["MySQL"],
         hardware: {
             microcontrollers: ["Arduino", "Raspberry Pi", "ESP32"],
-            simulation: ["LT Spice" , "Cadence Virtuoso" , "Vivado" ]
+            simulation: ["LT Spice" , "Cadence Virtuoso , Genus , Innovus , Xcelium , Tempus" , "Vivado & Vitis" ]
         },
         design: {
             graphics: ["Figma", "Canva"],
