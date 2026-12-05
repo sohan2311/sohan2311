@@ -8,10 +8,6 @@
   <img src="https://user-images.githubusercontent.com/74038190/240304586-d48893bd-0757-481c-8d7e-ba3e163feae7.png" width="800">
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4bdc-a9db-a9b7ae6a5d7f.gif" width="500">
-</div>
-
 <!-- Website-Style Navigation Bar -->
 <div align="center">
   <a href="#-about-me"><img src="https://img.shields.io/badge/About-00FFFF?style=for-the-badge&labelColor=000000" alt="About"/></a>
@@ -257,10 +253,6 @@ const sohan = {
   </table>
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7eee7ca.gif" width="400">
-</div>
-
 ---
 
 ## 🔥 Featured Projects
@@ -328,31 +320,36 @@ const sohan = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sohan2311&show_icons=true&theme=neon&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff00ff&text_color=ffffff&border_radius=15" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sohan2311&theme=tokyonight" alt="GitHub Profile Summary" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sohan2311&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sohan2311&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sohan2311&theme=neon-dark&hide_border=true&background=0d1117&stroke=00ffff&ring=ff00ff&fire=ff6600&currStreakLabel=00ffff&border_radius=15" alt="GitHub Streak" />
 </div>
 
+## 🏆 GitHub Highlights & Milestones
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohan2311&layout=compact&theme=neon&hide_border=true&bg_color=0d1117&title_color=00ffff&text_color=ffffff&border_radius=15" alt="Top Languages" />
+  <img src="https://img.shields.io/github/stars/sohan2311?affiliations=OWNER&style=for-the-badge&color=00ffff&labelColor=000000" alt="Total Stars" />
+  <img src="https://img.shields.io/github/followers/sohan2311?label=Followers&style=for-the-badge&color=ff00ff&labelColor=000000" alt="GitHub Followers" />
+  <img src="https://komarev.com/ghpvc/?username=sohan2311&label=Profile%20views&color=ff6600&style=for-the-badge&labelColor=000000" alt="Profile Views" />
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d42b-4505-b826-17a295a8a0b6.gif" width="500">
-</div>
-
-## 🏆 GitHub Trophies
+<br/>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sohan2311&theme=neon&no-frame=true&no-bg=false&row=1&column=6&title=MultiLanguage,Commits,PullRequest,Reviews,Repositories,Stars&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sohan2311&theme=tokyonight&utcOffset=5.5" alt="Commit Hours (UTC +5:30)" />
 </div>
 
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sohan2311&custom_title=Sohan's%20Contribution%20Graph&bg_color=0d1117&color=00ffff&line=ff00ff&point=ff6600&area=true&hide_border=true&theme=high-contrast" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sohan2311&custom_title=Sohan's%20Contribution%20Graph&bg_color=0d1117&color=00ffff&line=ff00ff&point=ff6600&area=true&hide_border=true&theme=high-contrast" alt="Contribution Graph" />
 </div>
 
 <div align="center">
@@ -385,10 +382,6 @@ const sohan = {
   <a href="mailto:523ec0001@iiitk.ac.in">
     <img src="https://img.shields.io/badge/Academic_Email-1a73e8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Academic Email" />
   </a>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4bdc-a9db-a9b7ae6a5d7f.gif" width="300">
 </div>
 
 ## 📝 Highlights & Updates
@@ -424,14 +417,16 @@ const sohan = {
   <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="500">
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750680-266fa8aa-39ca-4e87-b000-46b14bcc6712.gif" width="400">
-</div>
-
 ## 🎮 Coding Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sohan2311&bg_color=000000&color=00ffff&line=ff00ff&point=ff6600&area=true&hide_border=true&custom_title=Silicon%20%26%20FPGA%20Engineering%20Activity" width="100%" alt="Activity Graph"/>
+  <img src="https://ghchart.rshah.org/00ffff/sohan2311" alt="GitHub Contribution Calendar" width="90%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sohan2311&bg_color=000000&color=00ffff&line=ff00ff&point=ff6600&area=true&hide_border=true&custom_title=Silicon%20%26%20FPGA%20Engineering%20Activity" width="100%" alt="Activity Graph"/>
 </div>
 
 ---
@@ -442,14 +437,6 @@ const sohan = {
 </div>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-8ce9d4c6dd35.gif" width="400">
-</div>
-
-<div align="center">
   <h3>💫 Thanks for visiting! Have a great day! 💫</h3>
   <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="100">
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212746036-6141f7de-9351-4e9a-9819-b4ccf151e3f6.gif" width="900">
 </div>
