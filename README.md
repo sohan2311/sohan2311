@@ -486,7 +486,7 @@ const sohan = {
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sohan2311&bg_color=000000&color=00ffff&line=ff00ff&point=ff6600&area=true&hide_border=true&custom_title=Silicon%20%26%20FPGA%20Engineering%20Activity" width="100%" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sohan2311&bg_color=0d1117&color=00ffff&line=ff00ff&point=ff6600&area=true&hide_border=true&custom_title=Silicon%20%2B%20FPGA%20Engineering%20Activity" width="100%" alt="Activity Graph"/>
 </div>
 
 ---
