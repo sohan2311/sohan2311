@@ -63,7 +63,7 @@ const sohan = {
         devAndDesign: ["Linux", "Git", "VS Code", "Google Colab", "Figma", "Canva", "DaVinci Resolve", "MS Office"]
     },
     hobbies: ["🌍 Travelling", "📺 Binge Watching", "⚽ Football", "🏏 Cricket", "📚 Bengali Detective Stories"],
-    currentFocus: "Real-Time Neural Spike Sorting on Xilinx ZCU104 UltraScale+, Full-Custom Memory Circuits & FHE Silicon",
+    currentFocus: "Real-Time Neural Spike Sorting on Xilinx ZCU104 UltraScale+ (Completed), Full-Custom Memory Circuits & FHE Silicon",
     funFact: "I design RTL and silicon layouts by day, accelerate homomorphic encryption & neural pipelines by evening, and read Bengali detective stories by night!"
 };
 ```
@@ -78,6 +78,16 @@ const sohan = {
       <td align="center" width="320">
         <b>🏫 DAV Public School, Haldia</b><br/>
         <sub>Senior Secondary (AISSCE – CBSE)<br/>Physics, Chemistry, Mathematics, Biology, English</sub>
+      </td>
+    </tr>
+    <tr>
+      <th colspan="2" align="center">FPGA-Based Real-Time Neural Spike Sorting &amp; Micro-Electrode-Array Decoding on Xilinx ZCU104</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="top">
+        <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104"><img src="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/images/architecture/neural_spike_system_soc_architecture.png?raw=true" width="760" alt="FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104">Neural Spike Sorting SoC (Xilinx ZCU104)</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_Report.pdf">Project Report PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_PPT.pdf">Presentation PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/vivado_simulation/README.md">Vivado Simulations</a></b><br/><br/>
+        🧠 <i>Real-Time 4-Channel HW/SW Co-Design Spike Sorter on Zynq UltraScale+ (<code>XCZU7EV-2FFVC1156E</code>, Vivado 2023.2/2025.2)</i> • Time-multiplexed <b>63-tap symmetric bandpass FIR</b> (<code>300 Hz–3 kHz</code>, 1 shared DSP48E2) → <b>NEO Adaptive Detector</b> (<code>α=2^-8</code>, 1 ms refractory) → <b>32-sample Peak-Aligned Window</b> → <b>3D PCA ROM Projection</b> → <b>Multiplier-Free K=3 L1 Online Clustering</b> (<code>U1 FS-GABA</code>, <code>U2 RS-Glut</code>, <code>U3 IB-Burst</code>) @ <code>148.5 MHz</code>. Features a <b>CPU-free 720p60 HDMI dashboard</b> over 3× <code>GTHE4</code> lanes (<code>742.5 Mb/s/lane</code>), <b>AXI4 64-bit DDR4 ARGB1555 overlay + J96 USB mouse Lite-OS v2.0</b>, and <b>Digilent Analog Discovery 2</b> PMOD0 telemetry. Closed timing @ <code>148.5 MHz</code> (WNS <code>+1.097 ns</code>, <code>21,125 LUTs [9.17%]</code>, <code>31,576 FFs [6.85%]</code>, <code>18 BRAM [5.77%]</code>, <code>11 DSP48E2 [0.64%]</code>, <code>3.968 W</code> @ <code>28.9 °C</code>), verified across 3 Vivado <code>xsim</code> testbenches and <b>11 standard neurophysiology CSV datasets</b> on ZCU104 silicon.
       </td>
     </tr>
   </table>
@@ -223,6 +233,16 @@ const sohan = {
         <br><font color="#00FFFF">BFV / CKKS / NTT</font>
       </td>
     </tr>
+    <tr>
+      <th colspan="2" align="center">FPGA-Based Real-Time Neural Spike Sorting &amp; Micro-Electrode-Array Decoding on Xilinx ZCU104</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="top">
+        <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104"><img src="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/images/architecture/neural_spike_system_soc_architecture.png?raw=true" width="760" alt="FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104">Neural Spike Sorting SoC (Xilinx ZCU104)</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_Report.pdf">Project Report PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_PPT.pdf">Presentation PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/vivado_simulation/README.md">Vivado Simulations</a></b><br/><br/>
+        🧠 <i>Real-Time 4-Channel HW/SW Co-Design Spike Sorter on Zynq UltraScale+ (<code>XCZU7EV-2FFVC1156E</code>, Vivado 2023.2/2025.2)</i> • Time-multiplexed <b>63-tap symmetric bandpass FIR</b> (<code>300 Hz–3 kHz</code>, 1 shared DSP48E2) → <b>NEO Adaptive Detector</b> (<code>α=2^-8</code>, 1 ms refractory) → <b>32-sample Peak-Aligned Window</b> → <b>3D PCA ROM Projection</b> → <b>Multiplier-Free K=3 L1 Online Clustering</b> (<code>U1 FS-GABA</code>, <code>U2 RS-Glut</code>, <code>U3 IB-Burst</code>) @ <code>148.5 MHz</code>. Features a <b>CPU-free 720p60 HDMI dashboard</b> over 3× <code>GTHE4</code> lanes (<code>742.5 Mb/s/lane</code>), <b>AXI4 64-bit DDR4 ARGB1555 overlay + J96 USB mouse Lite-OS v2.0</b>, and <b>Digilent Analog Discovery 2</b> PMOD0 telemetry. Closed timing @ <code>148.5 MHz</code> (WNS <code>+1.097 ns</code>, <code>21,125 LUTs [9.17%]</code>, <code>31,576 FFs [6.85%]</code>, <code>18 BRAM [5.77%]</code>, <code>11 DSP48E2 [0.64%]</code>, <code>3.968 W</code> @ <code>28.9 °C</code>), verified across 3 Vivado <code>xsim</code> testbenches and <b>11 standard neurophysiology CSV datasets</b> on ZCU104 silicon.
+      </td>
+    </tr>
   </table>
 </div>
 
@@ -249,6 +269,16 @@ const sohan = {
     <tr>
       <td><b>EDA &amp; Hardware Boards</b></td>
       <td>Cadence (Virtuoso, Spectre, Assura, Genus, Innovus, Xcelium, Modus, Tempus), AMD/Xilinx (Vivado, Vitis, Vitis Model Composer, PetaLinux, VIO, ILA), Synopsys Sentaurus TCAD, LTspice, KiCAD, Analog Discovery 2 (WaveForms), ZCU104 UltraScale+, Zynq-7000, PYNQ-Z2, Jetson Orin Nano, STM32, Raspberry Pi, Arduino</td>
+    </tr>
+    <tr>
+      <th colspan="2" align="center">FPGA-Based Real-Time Neural Spike Sorting &amp; Micro-Electrode-Array Decoding on Xilinx ZCU104</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="top">
+        <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104"><img src="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/images/architecture/neural_spike_system_soc_architecture.png?raw=true" width="760" alt="FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104">Neural Spike Sorting SoC (Xilinx ZCU104)</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_Report.pdf">Project Report PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_PPT.pdf">Presentation PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/vivado_simulation/README.md">Vivado Simulations</a></b><br/><br/>
+        🧠 <i>Real-Time 4-Channel HW/SW Co-Design Spike Sorter on Zynq UltraScale+ (<code>XCZU7EV-2FFVC1156E</code>, Vivado 2023.2/2025.2)</i> • Time-multiplexed <b>63-tap symmetric bandpass FIR</b> (<code>300 Hz–3 kHz</code>, 1 shared DSP48E2) → <b>NEO Adaptive Detector</b> (<code>α=2^-8</code>, 1 ms refractory) → <b>32-sample Peak-Aligned Window</b> → <b>3D PCA ROM Projection</b> → <b>Multiplier-Free K=3 L1 Online Clustering</b> (<code>U1 FS-GABA</code>, <code>U2 RS-Glut</code>, <code>U3 IB-Burst</code>) @ <code>148.5 MHz</code>. Features a <b>CPU-free 720p60 HDMI dashboard</b> over 3× <code>GTHE4</code> lanes (<code>742.5 Mb/s/lane</code>), <b>AXI4 64-bit DDR4 ARGB1555 overlay + J96 USB mouse Lite-OS v2.0</b>, and <b>Digilent Analog Discovery 2</b> PMOD0 telemetry. Closed timing @ <code>148.5 MHz</code> (WNS <code>+1.097 ns</code>, <code>21,125 LUTs [9.17%]</code>, <code>31,576 FFs [6.85%]</code>, <code>18 BRAM [5.77%]</code>, <code>11 DSP48E2 [0.64%]</code>, <code>3.968 W</code> @ <code>28.9 °C</code>), verified across 3 Vivado <code>xsim</code> testbenches and <b>11 standard neurophysiology CSV datasets</b> on ZCU104 silicon.
+      </td>
     </tr>
   </table>
 </div>
@@ -285,6 +315,16 @@ const sohan = {
         🔐 <i>End-to-End Hardware–Cloud–Hardware Approximate FHE on Digilent ZedBoard (<code>xc7z020clg484-1</code>, Vivado 2025.2)</i> • Ring <code>N = 1024</code> (<code>512</code> slots, <code>D = 2^15</code>, <code>Q_L = 2^52</code>), AXI4-Lite PS7 custom IPs (<code>Encryption_CKKS</code> &amp; <code>Decryption_CKKS</code>), <b>4-Stage Hardware Bootstrapping</b> (<code>bs_mod_raise</code> → <code>bs_coeff_to_slot</code> → Chebyshev/Double-Angle <code>bs_eval_mod</code> → <code>bs_slot_to_coeff</code>, <code>bs_stages_seen = 0xF</code>), <b>ThingSpeak Cloud MATLAB Analysis</b> (<code>FHE.Add</code> / <code>FHE.Mult</code>), and <b>2-Pass Hardware Relinearization (RELIN) + Rescaling</b>. Closed timing @ <code>50 MHz</code> (Enc WNS <code>+3.463 ns</code>, <code>2,148 LUTs</code>, <code>45.5 BRAM</code>, <code>26 DSP48E1</code> | Dec WNS <code>+9.151 ns</code>, <code>1,514 LUTs</code>, <code>12.0 BRAM</code>) with <b>0 DRC Errors</b>; silicon-verified across <b>10 Indian languages</b> (<code>40,960</code> pts each, Pearson <code>r ≥ 0.999992</code>), Cloud <code>FHE.Add</code> (<code>68.27 dB</code>), and Cloud <code>FHE.Mult</code> (<code>HW-vs-SW Diff = 0</code>).
       </td>
     </tr>
+    <tr>
+      <th colspan="2" align="center">FPGA-Based Real-Time Neural Spike Sorting &amp; Micro-Electrode-Array Decoding on Xilinx ZCU104</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="top">
+        <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104"><img src="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/images/architecture/neural_spike_system_soc_architecture.png?raw=true" width="760" alt="FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104">Neural Spike Sorting SoC (Xilinx ZCU104)</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_Report.pdf">Project Report PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_PPT.pdf">Presentation PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/vivado_simulation/README.md">Vivado Simulations</a></b><br/><br/>
+        🧠 <i>Real-Time 4-Channel HW/SW Co-Design Spike Sorter on Zynq UltraScale+ (<code>XCZU7EV-2FFVC1156E</code>, Vivado 2023.2/2025.2)</i> • Time-multiplexed <b>63-tap symmetric bandpass FIR</b> (<code>300 Hz–3 kHz</code>, 1 shared DSP48E2) → <b>NEO Adaptive Detector</b> (<code>α=2^-8</code>, 1 ms refractory) → <b>32-sample Peak-Aligned Window</b> → <b>3D PCA ROM Projection</b> → <b>Multiplier-Free K=3 L1 Online Clustering</b> (<code>U1 FS-GABA</code>, <code>U2 RS-Glut</code>, <code>U3 IB-Burst</code>) @ <code>148.5 MHz</code>. Features a <b>CPU-free 720p60 HDMI dashboard</b> over 3× <code>GTHE4</code> lanes (<code>742.5 Mb/s/lane</code>), <b>AXI4 64-bit DDR4 ARGB1555 overlay + J96 USB mouse Lite-OS v2.0</b>, and <b>Digilent Analog Discovery 2</b> PMOD0 telemetry. Closed timing @ <code>148.5 MHz</code> (WNS <code>+1.097 ns</code>, <code>21,125 LUTs [9.17%]</code>, <code>31,576 FFs [6.85%]</code>, <code>18 BRAM [5.77%]</code>, <code>11 DSP48E2 [0.64%]</code>, <code>3.968 W</code> @ <code>28.9 °C</code>), verified across 3 Vivado <code>xsim</code> testbenches and <b>11 standard neurophysiology CSV datasets</b> on ZCU104 silicon.
+      </td>
+    </tr>
   </table>
 </div>
 
@@ -318,6 +358,16 @@ const sohan = {
         • <b>Crash Course on Python</b> — Google / Coursera Certification (Jul 2024)
       </td>
     </tr>
+    <tr>
+      <th colspan="2" align="center">FPGA-Based Real-Time Neural Spike Sorting &amp; Micro-Electrode-Array Decoding on Xilinx ZCU104</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="top">
+        <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104"><img src="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/images/architecture/neural_spike_system_soc_architecture.png?raw=true" width="760" alt="FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104">Neural Spike Sorting SoC (Xilinx ZCU104)</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_Report.pdf">Project Report PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_PPT.pdf">Presentation PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/vivado_simulation/README.md">Vivado Simulations</a></b><br/><br/>
+        🧠 <i>Real-Time 4-Channel HW/SW Co-Design Spike Sorter on Zynq UltraScale+ (<code>XCZU7EV-2FFVC1156E</code>, Vivado 2023.2/2025.2)</i> • Time-multiplexed <b>63-tap symmetric bandpass FIR</b> (<code>300 Hz–3 kHz</code>, 1 shared DSP48E2) → <b>NEO Adaptive Detector</b> (<code>α=2^-8</code>, 1 ms refractory) → <b>32-sample Peak-Aligned Window</b> → <b>3D PCA ROM Projection</b> → <b>Multiplier-Free K=3 L1 Online Clustering</b> (<code>U1 FS-GABA</code>, <code>U2 RS-Glut</code>, <code>U3 IB-Burst</code>) @ <code>148.5 MHz</code>. Features a <b>CPU-free 720p60 HDMI dashboard</b> over 3× <code>GTHE4</code> lanes (<code>742.5 Mb/s/lane</code>), <b>AXI4 64-bit DDR4 ARGB1555 overlay + J96 USB mouse Lite-OS v2.0</b>, and <b>Digilent Analog Discovery 2</b> PMOD0 telemetry. Closed timing @ <code>148.5 MHz</code> (WNS <code>+1.097 ns</code>, <code>21,125 LUTs [9.17%]</code>, <code>31,576 FFs [6.85%]</code>, <code>18 BRAM [5.77%]</code>, <code>11 DSP48E2 [0.64%]</code>, <code>3.968 W</code> @ <code>28.9 °C</code>), verified across 3 Vivado <code>xsim</code> testbenches and <b>11 standard neurophysiology CSV datasets</b> on ZCU104 silicon.
+      </td>
+    </tr>
   </table>
 </div>
 
@@ -325,7 +375,7 @@ const sohan = {
 
 ## 💼 What I'm Working On
 
-- 🔭 Currently building **FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104 UltraScale+ (HW/SW Co-Design)** — 63-tap FIR filter, adaptive-threshold NEO detector, waveform alignment, PCA projection & online clustering on PL + ARM Cortex-A53 PetaLinux over AXI4-Lite/DMA with HDMI live dashboard & Analog Discovery 2 SPI ADC/DAC validation (targeting `F1 > 0.9`, latency `< 2.5 ms`)
+- 🔭 Recently delivered **FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104 UltraScale+ (HW/SW Co-Design)** — 63-tap FIR, NEO detector, 32-sample alignment, 3D PCA ROM & K=3 L1 online clustering @ `148.5 MHz` (`WNS +1.097 ns`, `9.17%` LUT) with CPU-free 720p60 GTH HDMI dashboard, PYNQ/Lite-OS v2.0 USB-mouse GUI, 11 datasets, and Analog Discovery 2 PMOD telemetry ([repo](https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104))
 - 🌱 Exploring **Advanced RTL-to-GDSII Physical Design, Full-Custom Memory Macros, UVM/SVA Verification & DFT/ATPG**
 - 👯 Looking to collaborate on **VLSI Physical Design, FPGA Hardware Accelerators, Hardware Security (FHE), and Embedded/IoT Systems**
 - 💬 Ask me about **Verilog/SystemVerilog, Cadence Virtuoso/Genus/Innovus, Vivado/Zynq/PetaLinux, FHE Hardware Acceleration, and IoT**
