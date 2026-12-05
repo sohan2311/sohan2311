@@ -63,7 +63,7 @@ const sohan = {
         devAndDesign: ["Linux", "Git", "VS Code", "Google Colab", "Figma", "Canva", "DaVinci Resolve", "MS Office"]
     },
     hobbies: ["🌍 Travelling", "📺 Binge Watching", "⚽ Football", "🏏 Cricket", "📚 Bengali Detective Stories"],
-    currentFocus: "Real-Time Neural Spike Sorting on Xilinx ZCU104 UltraScale+ (Completed), Full-Custom Memory Circuits & FHE Silicon",
+    currentFocus: "VLSI Physical Design (RTL-to-GDSII), FPGA Edge Accelerators, Hardware Security (FHE) & Full-Custom Memory Circuits",
     funFact: "I design RTL and silicon layouts by day, accelerate homomorphic encryption & neural pipelines by evening, and read Bengali detective stories by night!"
 };
 ```
@@ -285,44 +285,72 @@ const sohan = {
 
 ---
 
-## 🔥 Featured Projects
+## 🔥 Featured Hardware &amp; VLSI Projects
 
 <div align="center">
   <table>
     <tr>
-      <th align="center">FPGA Edge Accelerator &amp; ASIC SoC (BFV &amp; CKKS FHE)</th>
+      <th align="center">FPGA-Based Real-Time Neural Spike Sorting &amp; MEA Decoding (ZCU104)</th>
+      <th align="center">CKKS Audio Bootstrapping &amp; Cloud FHE SoC (Zynq-7000)</th>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="440">
+        <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104"><img src="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/images/architecture/neural_spike_system_soc_architecture.png?raw=true" alt="FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104">Neural Spike Sorting SoC (ZCU104)</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_Report.pdf">Report</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/vivado_simulation/README.md">Simulations</a></b><br/><br/>
+        🧠 <i>XCZU7EV-2FFVC1156E (Vivado 2023.2 / 2025.2)</i> • 4-ch <code>30 kSps</code> 63-tap symmetric FIR + NEO + 32-pt alignment + 3D PCA ROM + K=3 L1 online clustering @ <code>148.5 MHz</code> (<code>WNS +1.097 ns</code>, <code>21,125</code> LUTs [<code>9.17%</code>], <code>11</code> DSP48E2, <code>3.968 W</code>) with CPU-free <code>720p60</code> GTH HDMI dashboard, DDR4 ARGB1555 Lite-OS GUI, 11 CSV benchmarks &amp; AD2 telemetry.
+      </td>
+      <td align="center" valign="top" width="440">
+        <a href="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000"><img src="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000/blob/main/images/architecture/ckks_cloud_interaction_block_diagram.png?raw=true" alt="FPGA-based CKKS Homomorphic Encryption of Audio with Bootstrapping" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000">CKKS Audio Bootstrapping &amp; Cloud FHE</a> • <a href="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000/blob/main/docs/CKKS_flow_architechture_literature_survey.pdf">Survey</a> • <a href="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000/blob/main/docs/CKKS_Bootstrapping.pdf">Notes</a></b><br/><br/>
+        🔐 <i>Digilent ZedBoard (<code>xc7z020clg484-1</code>, Vivado 2025.2)</i> • Ring <code>N=1024</code> (<code>Q_L=2^52</code>), AXI4-Lite PS7 IPs, <b>4-Stage Hardware Bootstrapping</b> (<code>bs_stages_seen=0xF</code>), ThingSpeak MATLAB Cloud (<code>FHE.Add</code>/<code>Mult</code>), &amp; 2-Pass RELIN @ <code>50 MHz</code> (Enc WNS <code>+3.463 ns</code>, <code>0</code> DRC errors); silicon-verified across <b>10 Indian languages</b> (<code>r ≥ 0.999992</code>, <code>FHE.Mult</code> diff = <code>0</code>).
+      </td>
+    </tr>
+    <tr>
+      <th align="center">BFV FHE Edge Accelerator &amp; ASIC SoC (180nm → 90nm)</th>
       <th align="center">4-Word × 4-Bit Synchronous SRAM Register File (180nm)</th>
     </tr>
     <tr>
       <td align="center" valign="top" width="440">
-        <a href="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-"><img src="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-/blob/main/Pictures/Innovus%20180/chip_180.png?raw=true" alt="BFV &amp; CKKS FHE SoC &amp; FPGA Accelerator" /></a><br/><br/>
-        <b><a href="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-">ASIC SoC (180nm / 90nm)</a> • <a href="https://github.com/sohan2311/Hardware-Accelerated-CKKS-Homomorphic-Encryption-Zynq-7000">CKKS FPGA (Zynq-7000)</a> • <a href="https://github.com/sohan2311/BFV-Homomorphic-Encryption-of-Image-using-Cloud">Cloud Gateway</a></b><br/><br/>
-        🏆 <i>IEEE INDISCON 2026 Best Paper Award</i> • Host-independent BFV core on Zynq-7000 (<code>1,249 LUTs</code>, <code>3 DSP48</code>, <code>35.24 MHz</code>, <code>4096/4096</code> lossless pixels) + RTL-to-GDSII in Genus/Innovus (<code>180nm → 90nm</code>: <code>70.6%</code> area &amp; <code>80.5%</code> power reduction at <code>1.45 mW</code>, <code>58 pJ/pixel</code>, DRC/LVS/antenna clean) + CKKS bootstrapping on FPGA.
+        <a href="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-"><img src="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-/blob/main/Pictures/Innovus%20180/chip_180.png?raw=true" alt="BFV FHE SoC &amp; FPGA Accelerator" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-">ASIC SoC (180nm / 90nm)</a> • <a href="https://github.com/sohan2311/BFV-Homomorphic-Encryption-of-Image-using-Cloud">Cloud BFV Gateway</a></b><br/><br/>
+        🏆 <i>IEEE INDISCON 2026 Best Paper Award</i> • Host-independent BFV core on Zynq-7000 (<code>1,249 LUTs</code>, <code>3 DSP48</code>, <code>35.24 MHz</code>, <code>4096/4096</code> lossless pixels) + full RTL-to-GDSII in Genus/Innovus (<code>180nm → 90nm</code>: <code>70.6%</code> area &amp; <code>80.5%</code> power reduction at <code>1.45 mW</code>, <code>58 pJ/pixel</code>, DRC/LVS/antenna clean).
       </td>
       <td align="center" valign="top" width="440">
         <a href="https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers"><img src="https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers/blob/main/images/System_Architecture.png?raw=true" alt="4-Word x 4-Bit Synchronous SRAM Register File" /></a><br/><br/>
-        <b><a href="https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers">4-Word × 4-Bit Synchronous SRAM Register File</a></b><br/><br/>
-        ⚡ <i>Full-Custom Silicon (Cadence Virtuoso, GPDK 180nm)</i> • <code>208</code> transistors (<code>6T</code> bitcells, <code>2-to-4</code> row decoder, precharge/equalization, write drivers, latch-type differential sense amplifiers). Achieved <code>185.9 ps</code> read delay (<code>214.5 ps</code> RC-extracted), <code>162.8 ps</code> write delay, <code>79.71 µW</code> @ <code>100 MHz</code>, Assura DRC clean, <code>100%</code> LVS match, error-free GDSII.
+        <b><a href="https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers">4×4 Synchronous SRAM Register File</a></b><br/><br/>
+        ⚡ <i>Full-Custom Silicon (Cadence Virtuoso, GPDK 180nm)</i> • <code>208</code> transistors (<code>6T</code> bitcells, <code>2-to-4</code> decoder, precharge/equalization, write drivers, latch-type differential sense amplifiers). Achieved <code>185.9 ps</code> read delay (<code>214.5 ps</code> RC-extracted), <code>162.8 ps</code> write delay, <code>79.71 µW</code> @ <code>100 MHz</code>, Assura DRC/LVS clean GDSII.
       </td>
     </tr>
     <tr>
-      <th colspan="2" align="center">FPGA-based Hardware-Accelerated CKKS Homomorphic Encryption of Audio Signal with Bootstrapping using Cloud in Zynq-7000</th>
+      <th align="center">Hardware-Accelerated CKKS Image Co-Processor (Zynq-7000)</th>
+      <th align="center">Scalable 1D-to-2D Priority Encoder (180nm / 90nm / 45nm)</th>
     </tr>
     <tr>
-      <td colspan="2" align="center" valign="top">
-        <a href="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000"><img src="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000/blob/main/images/architecture/ckks_cloud_interaction_block_diagram.png?raw=true" width="760" alt="FPGA-based CKKS Homomorphic Encryption of Audio with Bootstrapping using Cloud in Zynq-7000" /></a><br/><br/>
-        <b><a href="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000">CKKS Audio Bootstrapping &amp; Cloud FHE SoC (Zynq-7000)</a> • <a href="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000/blob/main/docs/CKKS_flow_architechture_literature_survey.pdf">Literature Survey PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000/blob/main/docs/CKKS_Bootstrapping.pdf">Handwritten Notes PDF</a></b><br/><br/>
-        🔐 <i>End-to-End Hardware–Cloud–Hardware Approximate FHE on Digilent ZedBoard (<code>xc7z020clg484-1</code>, Vivado 2025.2)</i> • Ring <code>N = 1024</code> (<code>512</code> slots, <code>D = 2^15</code>, <code>Q_L = 2^52</code>), AXI4-Lite PS7 custom IPs (<code>Encryption_CKKS</code> &amp; <code>Decryption_CKKS</code>), <b>4-Stage Hardware Bootstrapping</b> (<code>bs_mod_raise</code> → <code>bs_coeff_to_slot</code> → Chebyshev/Double-Angle <code>bs_eval_mod</code> → <code>bs_slot_to_coeff</code>, <code>bs_stages_seen = 0xF</code>), <b>ThingSpeak Cloud MATLAB Analysis</b> (<code>FHE.Add</code> / <code>FHE.Mult</code>), and <b>2-Pass Hardware Relinearization (RELIN) + Rescaling</b>. Closed timing @ <code>50 MHz</code> (Enc WNS <code>+3.463 ns</code>, <code>2,148 LUTs</code>, <code>45.5 BRAM</code>, <code>26 DSP48E1</code> | Dec WNS <code>+9.151 ns</code>, <code>1,514 LUTs</code>, <code>12.0 BRAM</code>) with <b>0 DRC Errors</b>; silicon-verified across <b>10 Indian languages</b> (<code>40,960</code> pts each, Pearson <code>r ≥ 0.999992</code>), Cloud <code>FHE.Add</code> (<code>68.27 dB</code>), and Cloud <code>FHE.Mult</code> (<code>HW-vs-SW Diff = 0</code>).
+      <td align="center" valign="top" width="440">
+        <a href="https://github.com/sohan2311/Hardware-Accelerated-CKKS-Homomorphic-Encryption-Zynq-7000"><img src="https://github.com/sohan2311/Hardware-Accelerated-CKKS-Homomorphic-Encryption-Zynq-7000/blob/main/my_photo_side_by_side_comparison.png?raw=true" alt="CKKS Image Co-Processor on Zynq-7000" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/Hardware-Accelerated-CKKS-Homomorphic-Encryption-Zynq-7000">CKKS RGB Image FPGA Accelerator</a></b><br/><br/>
+        🖼️ <i>Digilent ZedBoard (<code>XC7Z020-CLG484-1</code>, Vivado 2025.2)</i> • Hardware-in-the-loop CKKS co-processor featuring <b>24-PE NTT engine</b>, Barrett reduction, AXI4-Lite slave interface, bare-metal ARM Cortex-A9 Vitis driver, and full <code>512×512</code> RGB encrypted image brightness/filtering pipeline over UART/JTAG.
+      </td>
+      <td align="center" valign="top" width="440">
+        <a href="https://github.com/sohan2311/Scalable-High-Performance-Priority-Encoder-Using-1D-Array-to-2D-Array-Conversion"><img src="https://github.com/sohan2311/Scalable-High-Performance-Priority-Encoder-Using-1D-Array-to-2D-Array-Conversion/blob/main/Images/PE%2064.png?raw=true" alt="Scalable 1D-to-2D Priority Encoder" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/Scalable-High-Performance-Priority-Encoder-Using-1D-Array-to-2D-Array-Conversion">1D-to-2D Scalable Priority Encoder (ASIC)</a></b><br/><br/>
+        📐 <i>Semi-Custom RTL-to-GDSII (Cadence Genus &amp; Innovus, 180nm/90nm/45nm)</i> • Converts L-bit linear vectors (<code>4-bit</code> to <code>4096-bit</code>) into parallel <code>M×N</code> row/column priority matrices, achieving up to <code>649 MHz</code> (<code>1.54 ns</code> critical path) on 64-bit PE with full CTS, NanoRoute, and post-layout sign-off.
       </td>
     </tr>
     <tr>
-      <th colspan="2" align="center">FPGA-Based Real-Time Neural Spike Sorting &amp; Micro-Electrode-Array Decoding on Xilinx ZCU104</th>
+      <th align="center">Comprehensive DFT &amp; ATPG Flow for 16-Bit Pipelined ALU</th>
+      <th align="center">SystemVerilog Assertions (SVA) Verification Suite</th>
     </tr>
     <tr>
-      <td colspan="2" align="center" valign="top">
-        <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104"><img src="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/images/architecture/neural_spike_system_soc_architecture.png?raw=true" width="760" alt="FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104" /></a><br/><br/>
-        <b><a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104">Neural Spike Sorting SoC (Xilinx ZCU104)</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_Report.pdf">Project Report PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/docs/523EC0001_523EC0012_Project_PPT.pdf">Presentation PDF</a> • <a href="https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104/blob/main/vivado_simulation/README.md">Vivado Simulations</a></b><br/><br/>
-        🧠 <i>Real-Time 4-Channel HW/SW Co-Design Spike Sorter on Zynq UltraScale+ (<code>XCZU7EV-2FFVC1156E</code>, Vivado 2023.2/2025.2)</i> • Time-multiplexed <b>63-tap symmetric bandpass FIR</b> (<code>300 Hz–3 kHz</code>, 1 shared DSP48E2) → <b>NEO Adaptive Detector</b> (<code>α=2^-8</code>, 1 ms refractory) → <b>32-sample Peak-Aligned Window</b> → <b>3D PCA ROM Projection</b> → <b>Multiplier-Free K=3 L1 Online Clustering</b> (<code>U1 FS-GABA</code>, <code>U2 RS-Glut</code>, <code>U3 IB-Burst</code>) @ <code>148.5 MHz</code>. Features a <b>CPU-free 720p60 HDMI dashboard</b> over 3× <code>GTHE4</code> lanes (<code>742.5 Mb/s/lane</code>), <b>AXI4 64-bit DDR4 ARGB1555 overlay + J96 USB mouse Lite-OS v2.0</b>, and <b>Digilent Analog Discovery 2</b> PMOD0 telemetry. Closed timing @ <code>148.5 MHz</code> (WNS <code>+1.097 ns</code>, <code>21,125 LUTs [9.17%]</code>, <code>31,576 FFs [6.85%]</code>, <code>18 BRAM [5.77%]</code>, <code>11 DSP48E2 [0.64%]</code>, <code>3.968 W</code> @ <code>28.9 °C</code>), verified across 3 Vivado <code>xsim</code> testbenches and <b>11 standard neurophysiology CSV datasets</b> on ZCU104 silicon.
+      <td align="center" valign="top" width="440">
+        <a href="https://github.com/sohan2311/Comprehensive-DFT-and-ATPG-Flow-for-16-bit-Pipelined-ALU-with-FSM-Control"><img src="https://github.com/sohan2311/Comprehensive-DFT-and-ATPG-Flow-for-16-bit-Pipelined-ALU-with-FSM-Control/blob/main/Block%20Diagram/Main%20Workflow%20Block%20Diagram.png?raw=true" alt="DFT and ATPG Flow for 16-bit Pipelined ALU" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/Comprehensive-DFT-and-ATPG-Flow-for-16-bit-Pipelined-ALU-with-FSM-Control">16-Bit ALU DFT &amp; Modus ATPG Flow</a></b><br/><br/>
+        🔍 <i>Cadence Xcelium, Genus &amp; Modus (90nm)</i> • Complete Design-for-Testability pipeline on a 16-operation FSM-controlled pipelined ALU: RTL simulation, scan-chain insertion (<code>scan_en</code>, <code>test_clk</code>), Modus ATPG stuck-at test vector generation (<code>&gt;95%</code> fault coverage), and gate-level vector verification.
+      </td>
+      <td align="center" valign="top" width="440">
+        <a href="https://github.com/sohan2311/VLSI-Verification-System-Verilog-Assertion---Verification-Suit-"><img src="https://github.com/sohan2311/VLSI-Verification-System-Verilog-Assertion---Verification-Suit-/blob/main/04_nonoverlapping_implication/Waveform%20Results.png?raw=true" alt="SystemVerilog Assertions Verification Suite" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/VLSI-Verification-System-Verilog-Assertion---Verification-Suit-">SVA Formal &amp; Temporal Verification Suite</a></b><br/><br/>
+        ✅ <i>SystemVerilog / Aldec Riviera-PRO &amp; EPWave</i> • 10-part VLSI verification suite covering immediate &amp; concurrent assertions, overlapping/non-overlapping implications (<code>|-></code>, <code>|=></code>), temporal sequences, repetition bursts, AXI-style handshakes, SPI checks, and external <code>bind</code> modules.
       </td>
     </tr>
   </table>
@@ -375,7 +403,6 @@ const sohan = {
 
 ## 💼 What I'm Working On
 
-- 🔭 Recently delivered **FPGA-Based Real-Time Neural Spike Sorting on Xilinx ZCU104 UltraScale+ (HW/SW Co-Design)** — 63-tap FIR, NEO detector, 32-sample alignment, 3D PCA ROM & K=3 L1 online clustering @ `148.5 MHz` (`WNS +1.097 ns`, `9.17%` LUT) with CPU-free 720p60 GTH HDMI dashboard, PYNQ/Lite-OS v2.0 USB-mouse GUI, 11 datasets, and Analog Discovery 2 PMOD telemetry ([repo](https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104))
 - 🌱 Exploring **Advanced RTL-to-GDSII Physical Design, Full-Custom Memory Macros, UVM/SVA Verification & DFT/ATPG**
 - 👯 Looking to collaborate on **VLSI Physical Design, FPGA Hardware Accelerators, Hardware Security (FHE), and Embedded/IoT Systems**
 - 💬 Ask me about **Verilog/SystemVerilog, Cadence Virtuoso/Genus/Innovus, Vivado/Zynq/PetaLinux, FHE Hardware Acceleration, and IoT**
@@ -458,6 +485,7 @@ const sohan = {
 ## 📝 Highlights & Updates
 
 <!-- BLOG-POST-LIST:START -->
+- [FPGA-Based Real-Time Neural Spike Sorting & MEA Decoding on Xilinx ZCU104](https://github.com/sohan2311/FPGA-based-Real-Time-Neural-Spike-Sorting-on-Xilinx-ZCU104)
 - [FPGA-based Hardware-Accelerated CKKS Homomorphic Encryption of Audio Signal with Bootstrapping using Cloud in Zynq-7000](https://github.com/sohan2311/FPGA-based-CKKS-Homomorphic-Encryption-of-Audio-with-Bootstrapping-using-Cloud-in-Zynq-7000)
 - [IEEE INDISCON 2026 Best Paper — BFV FHE Edge Accelerator & ASIC SoC](https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-)
 - [National Entrepreneurship Challenge](https://www.linkedin.com/feed/update/urn:li:activity:7312592424265007105/)
@@ -469,7 +497,7 @@ const sohan = {
 
 - 🎯 Tape out an **ASIC / SoC Design** through full **RTL-to-GDSII sign-off** (Synthesis, STA, DFT/BIST & Physical Verification)
 - 🔬 Architect **High-Speed Edge AI & Cryptographic Hardware Accelerators** on FPGA & Custom Silicon
-- 🔄 Complete **Real-Time Neural Spike Sorting** HW/SW Co-Design on Xilinx ZCU104 UltraScale+ (`F1 > 0.9`, `< 2.5 ms`)
+- 🔄 Scale **Biomedical & Neural Signal Processing SoCs** across multi-channel FPGA & low-power ASIC platforms
 - 📚 Master **Advanced Analog/Mixed-Signal Layout, UVM Verification & Multi-Node RTL-to-GDSII**
 - 🚀 Contribute to open-source **VLSI, EDA & Hardware Security** projects
 
@@ -483,10 +511,10 @@ const sohan = {
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="500">
 </div>
 
-## 🎮 CODING the new form of LIFE
+## ⚡ ARCHITECTING SILICON from RTL to GDSII
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="500">
+  <img src="https://github.com/sohan2311/sohan2311/blob/main/assets/vlsi_rtl_engineering.png?raw=true" width="680" alt="RTL to GDSII Silicon & FPGA Engineering">
 </div>
 
 ## 🎮 Coding Activity
