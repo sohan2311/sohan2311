@@ -1,7 +1,7 @@
 # Hi there! 👋 I'm Sohan Maity
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=33&duration=2000&pause=800&color=00FFFF&background=000000&center=true&vCenter=true&width=850&height=100&lines=4th+Year+ECE+Undergrad;IIITDM+KURNOOL;VLSI+%26+MICROELECTRONICS;MINOR+in+IoT;RTL+DESIGN+%26+FPGA+PROTOTYPING;FULL-CUSTOM+IC+%26+RTL-to-GDSII;HARDWARE+SECURITY+(BFV+%26+CKKS+FHE);VERIFICATION%2C+DFT%2C+BIST+%26+STA;HW%2FSW+CO-DESIGN+%26+NEURAL+SYSTEMS;ALWAYS+INNOVATING+%26+LEARNING" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=33&duration=2000&pause=800&color=00FFFF&background=000000&center=true&vCenter=true&width=850&height=100&lines=4th+Year+ECE+Undergrad;IIIT+KURNOOL;VLSI+%26+MICROELECTRONICS;MINOR+in+IoT;RTL+DESIGN+%26+FPGA+PROTOTYPING;FULL-CUSTOM+IC+%26+RTL-to-GDSII;HARDWARE+SECURITY+(BFV+%26+CKKS+FHE);VERIFICATION%2C+DFT%2C+BIST+%26+STA;HW%2FSW+CO-DESIGN+%26+NEURAL+SYSTEMS;ALWAYS+INNOVATING+%26+LEARNING" alt="Typing SVG" />
 </div>
 
 <div align="center">
