@@ -258,13 +258,34 @@ const sohan = {
 ## 🔥 Featured Projects
 
 <div align="center">
-
-| FPGA Edge Accelerator & ASIC SoC (BFV & CKKS FHE) | 4-Word × 4-Bit Synchronous SRAM Register File (180nm) |
-|:---:|:---:|
-| [![BFV & CKKS FHE SoC & FPGA Accelerator](https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-/blob/main/Pictures/Innovus%20180/chip_180.png?raw=true)](https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-) | [![4-Word x 4-Bit Synchronous SRAM Register File](https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers/blob/main/images/System_Architecture.png?raw=true)](https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers) |
-| **[ASIC SoC (180nm / 90nm)](https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-)** • **[CKKS FPGA (Zynq-7000)](https://github.com/sohan2311/Hardware-Accelerated-CKKS-Homomorphic-Encryption-Zynq-7000)** • **[Cloud Gateway](https://github.com/sohan2311/BFV-Homomorphic-Encryption-of-Image-using-Cloud)** | **[4-Word × 4-Bit Synchronous SRAM Register File](https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers)** |
-| 🏆 *IEEE INDISCON 2026 Best Paper Award* • Host-independent BFV core on Zynq-7000 (`1,249 LUTs`, `3 DSP48`, `35.24 MHz`, `4096/4096` lossless pixels) + RTL-to-GDSII in Genus/Innovus (`180nm → 90nm`: `70.6%` area &amp; `80.5%` power reduction at `1.45 mW`, `58 pJ/pixel`, DRC/LVS/antenna clean) + CKKS bootstrapping on FPGA. | ⚡ *Full-Custom Silicon (Cadence Virtuoso, GPDK 180nm)* • `208` transistors (`6T` bitcells, `2-to-4` row decoder, precharge/equalization, write drivers, latch-type differential sense amplifiers). Achieved `185.9 ps` read delay (`214.5 ps` RC-extracted), `162.8 ps` write delay, `79.71 µW` @ `100 MHz`, Assura DRC clean, `100%` LVS match, error-free GDSII. |
-
+  <table>
+    <tr>
+      <th align="center">FPGA Edge Accelerator &amp; ASIC SoC (BFV &amp; CKKS FHE)</th>
+      <th align="center">4-Word × 4-Bit Synchronous SRAM Register File (180nm)</th>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="440">
+        <a href="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-"><img src="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-/blob/main/Pictures/Innovus%20180/chip_180.png?raw=true" alt="BFV &amp; CKKS FHE SoC &amp; FPGA Accelerator" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-">ASIC SoC (180nm / 90nm)</a> • <a href="https://github.com/sohan2311/Hardware-Accelerated-CKKS-Homomorphic-Encryption-Zynq-7000">CKKS FPGA (Zynq-7000)</a> • <a href="https://github.com/sohan2311/BFV-Homomorphic-Encryption-of-Image-using-Cloud">Cloud Gateway</a></b><br/><br/>
+        🏆 <i>IEEE INDISCON 2026 Best Paper Award</i> • Host-independent BFV core on Zynq-7000 (<code>1,249 LUTs</code>, <code>3 DSP48</code>, <code>35.24 MHz</code>, <code>4096/4096</code> lossless pixels) + RTL-to-GDSII in Genus/Innovus (<code>180nm → 90nm</code>: <code>70.6%</code> area &amp; <code>80.5%</code> power reduction at <code>1.45 mW</code>, <code>58 pJ/pixel</code>, DRC/LVS/antenna clean) + CKKS bootstrapping on FPGA.
+      </td>
+      <td align="center" valign="top" width="440">
+        <a href="https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers"><img src="https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers/blob/main/images/System_Architecture.png?raw=true" alt="4-Word x 4-Bit Synchronous SRAM Register File" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/4-Word-x-4-Bit-Synchronous-SRAM-Register-File-with-Differential-Sense-Amplifiers">4-Word × 4-Bit Synchronous SRAM Register File</a></b><br/><br/>
+        ⚡ <i>Full-Custom Silicon (Cadence Virtuoso, GPDK 180nm)</i> • <code>208</code> transistors (<code>6T</code> bitcells, <code>2-to-4</code> row decoder, precharge/equalization, write drivers, latch-type differential sense amplifiers). Achieved <code>185.9 ps</code> read delay (<code>214.5 ps</code> RC-extracted), <code>162.8 ps</code> write delay, <code>79.71 µW</code> @ <code>100 MHz</code>, Assura DRC clean, <code>100%</code> LVS match, error-free GDSII.
+      </td>
+    </tr>
+    <tr>
+      <th colspan="2" align="center">CKKS Audio Encryption, 4-Stage Bootstrapping &amp; Cloud FHE SoC (Zynq-7000 ZedBoard)</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="top">
+        <a href="https://github.com/sohan2311/CKKS-Audio-Bootstrapping-Cloud-FHE-Zynq-7000"><img src="https://github.com/sohan2311/CKKS-Audio-Bootstrapping-Cloud-FHE-Zynq-7000/blob/main/images/architecture/ckks_cloud_interaction_block_diagram.png?raw=true" width="760" alt="CKKS Audio Bootstrapping and Cloud FHE SoC on Zynq-7000" /></a><br/><br/>
+        <b><a href="https://github.com/sohan2311/CKKS-Audio-Bootstrapping-Cloud-FHE-Zynq-7000">CKKS Audio Bootstrapping &amp; Cloud FHE SoC (Zynq-7000)</a> • <a href="https://github.com/sohan2311/CKKS-Audio-Bootstrapping-Cloud-FHE-Zynq-7000/blob/main/docs/CKKS_flow_architechture_literature_survey.pdf">Literature Survey PDF</a> • <a href="https://github.com/sohan2311/CKKS-Audio-Bootstrapping-Cloud-FHE-Zynq-7000/blob/main/docs/CKKS_Bootstrapping.pdf">Handwritten Notes PDF</a></b><br/><br/>
+        🔐 <i>End-to-End Hardware–Cloud–Hardware Approximate FHE on Digilent ZedBoard (<code>xc7z020clg484-1</code>, Vivado 2025.2)</i> • Ring <code>N = 1024</code> (<code>512</code> slots, <code>D = 2^15</code>, <code>Q_L = 2^52</code>), AXI4-Lite PS7 custom IPs (<code>Encryption_CKKS</code> &amp; <code>Decryption_CKKS</code>), <b>4-Stage Hardware Bootstrapping</b> (<code>bs_mod_raise</code> → <code>bs_coeff_to_slot</code> → Chebyshev/Double-Angle <code>bs_eval_mod</code> → <code>bs_slot_to_coeff</code>, <code>bs_stages_seen = 0xF</code>), <b>ThingSpeak Cloud MATLAB Analysis</b> (<code>FHE.Add</code> / <code>FHE.Mult</code>), and <b>2-Pass Hardware Relinearization (RELIN) + Rescaling</b>. Closed timing @ <code>50 MHz</code> (Enc WNS <code>+3.463 ns</code>, <code>2,148 LUTs</code>, <code>45.5 BRAM</code>, <code>26 DSP48E1</code> | Dec WNS <code>+9.151 ns</code>, <code>1,514 LUTs</code>, <code>12.0 BRAM</code>) with <b>0 Critical Warnings &amp; 0 DRC Errors</b>; silicon-verified across <b>10 Indian languages</b> (<code>40,960</code> pts each, Pearson <code>r ≥ 0.999992</code>), Cloud <code>FHE.Add</code> (<code>68.27 dB</code>), and Cloud <code>FHE.Mult</code> (<code>HW-vs-SW Diff = 0</code>).
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
@@ -387,6 +408,7 @@ const sohan = {
 ## 📝 Highlights & Updates
 
 <!-- BLOG-POST-LIST:START -->
+- [Hardware-Accelerated CKKS Audio Encryption, 4-Stage Bootstrapping & Cloud FHE SoC (Digilent ZedBoard)](https://github.com/sohan2311/CKKS-Audio-Bootstrapping-Cloud-FHE-Zynq-7000)
 - [IEEE INDISCON 2026 Best Paper — BFV FHE Edge Accelerator & ASIC SoC](https://github.com/sohan2311/SoC-BFV-Homomorphic-Encryption-Genus-Innovus-180-90-nm-)
 - [National Entrepreneurship Challenge](https://www.linkedin.com/feed/update/urn:li:activity:7312592424265007105/)
 - [Drone Bootcamp @ IIIT Kurnool](https://www.linkedin.com/in/sohan-maity-26881a288/overlay/1740420356802/single-media-viewer/?profileId=ACoAAEXjdfAB8YSP-qAEt416NZRTYMO0CFz8jqo)
