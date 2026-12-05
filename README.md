@@ -1,7 +1,7 @@
 # Hi there! 👋 I'm Sohan Maity
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=33&duration=2000&pause=800&color=00FFFF&background=000000&center=true&vCenter=true&width=850&height=100&lines=B.Tech+%2B+M.Tech+Dual+Degree+(ECE);M.Tech+1st+Year+%40+IIITDM+KURNOOL;VLSI+and+MICROELECTRONICS;MINOR+in+IoT+(9.67+CGPA);RTL+DESIGN+%26+FPGA+PROTOTYPING;FULL-CUSTOM+IC+%26+RTL-to-GDSII;HARDWARE+SECURITY+(BFV+%26+CKKS+FHE);VERIFICATION%2C+DFT%2C+BIST+%26+STA;IEEE+INDISCON+2026+BEST+PAPER+AWARD;HW%2FSW+CO-DESIGN+%26+NEURAL+SYSTEMS;ALWAYS+INNOVATING+%26+LEARNING" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=33&duration=2000&pause=800&color=00FFFF&background=000000&center=true&vCenter=true&width=850&height=100&lines=4th+Year+ECE+Undergrad;IIITDM+KURNOOL;VLSI+%26+MICROELECTRONICS;MINOR+in+IoT;RTL+DESIGN+%26+FPGA+PROTOTYPING;FULL-CUSTOM+IC+%26+RTL-to-GDSII;HARDWARE+SECURITY+(BFV+%26+CKKS+FHE);VERIFICATION%2C+DFT%2C+BIST+%26+STA;IEEE+INDISCON+2026+BEST+PAPER+AWARD;HW%2FSW+CO-DESIGN+%26+NEURAL+SYSTEMS;ALWAYS+INNOVATING+%26+LEARNING" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -26,8 +26,8 @@
 <br/>
 
 <div align="center">
-  <b>Dual-Degree (B.Tech + M.Tech) Electronics &amp; Communication Engineering @ IIITDM Kurnool</b><br/>
-  <sub>Specializing in <b>VLSI &amp; Microelectronics</b> | Minor in <b>Internet of Things (IoT)</b> | Kolkata &amp; Kurnool, India</sub>
+  <b>4th Year ECE Undergrad @ IIITDM Kurnool</b><br/>
+  <sub>Specialization: <b>VLSI &amp; Microelectronics</b> | Minor in <b>Internet of Things (IoT)</b> | Kolkata &amp; Kurnool, India</sub>
 </div>
 
 ---
@@ -39,10 +39,10 @@ const sohan = {
     name: "Sohan Maity",
     location: "Kolkata 🏠 & Kurnool 🎓 (India)",
     education: {
-        institute: "IIITDM Kurnool (Aug 2023 – July 2028)",
-        degree: "B.Tech + M.Tech (Dual Degree) in ECE — Currently M.Tech 1st Year",
-        specialization: "VLSI & Microelectronics (2026–28) | CGPA: 8.01 (till 7th Sem)",
-        minor: "Internet of Things (IoT) | Minor CGPA: 9.67"
+        institute: "IIITDM Kurnool",
+        status: "4th Year ECE Undergrad (Electronics & Communication Engineering)",
+        specialization: "VLSI & Microelectronics",
+        minor: "Internet of Things (IoT)"
     },
     languages: ["Verilog HDL", "SystemVerilog", "Python", "C", "C++", "Embedded C", "TCL & Shell Scripting", "MATLAB", "LaTeX"],
     coreDomains: {
@@ -76,12 +76,12 @@ const sohan = {
   <table>
     <tr>
       <td align="center" width="320">
-        <b>🎓 IIITDM Kurnool (2023 – 2028)</b><br/>
-        <sub>B.Tech + M.Tech Dual Degree in ECE<br/>M.Tech: VLSI &amp; Microelectronics<br/>CGPA: <b>8.01</b> (till 7th Sem) • IoT Minor: <b>9.67</b></sub>
+        <b>🎓 IIITDM Kurnool</b><br/>
+        <sub>4th Year ECE Undergrad<br/>Specialization: <b>VLSI &amp; Microelectronics</b><br/>Minor: <b>Internet of Things (IoT)</b></sub>
       </td>
       <td align="center" width="320">
         <b>🏫 DAV Public School, Haldia</b><br/>
-        <sub>Senior Secondary (AISSCE – CBSE)<br/>Physics, Chemistry, Mathematics, Biology, English<br/>Score: <b>95.2%</b></sub>
+        <sub>Senior Secondary (AISSCE – CBSE)<br/>Physics, Chemistry, Mathematics, Biology, English</sub>
       </td>
     </tr>
   </table>
