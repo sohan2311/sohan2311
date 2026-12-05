@@ -402,8 +402,8 @@ const sohan = {
 
 ## 🎯 2026–2027 Goals
 
-- ✅ Publish & win **Best Paper Award** at IEEE INDISCON 2026 for FHE Edge Accelerator & ASIC SoC
-- ✅ Tapeout-ready **180nm Full-Custom 4×4 SRAM Register File** (Assura DRC/LVS/RCX clean)
+- 🎯 Tape out an **ASIC / SoC Design** through full **RTL-to-GDSII sign-off** (Synthesis, STA, DFT/BIST & Physical Verification)
+- 🔬 Architect **High-Speed Edge AI & Cryptographic Hardware Accelerators** on FPGA & Custom Silicon
 - 🔄 Complete **Real-Time Neural Spike Sorting** HW/SW Co-Design on Xilinx ZCU104 UltraScale+ (`F1 > 0.9`, `< 2.5 ms`)
 - 📚 Master **Advanced Analog/Mixed-Signal Layout, UVM Verification & Multi-Node RTL-to-GDSII**
 - 🚀 Contribute to open-source **VLSI, EDA & Hardware Security** projects
