@@ -27,7 +27,7 @@
 
 <div align="center">
   <b>4th Year ECE Undergrad @ IIITDM Kurnool</b><br/>
-  <sub>Specialization: <b>VLSI &amp; Microelectronics</b> | Minor in <b>Internet of Things (IoT)</b> | Kolkata &amp; Kurnool, India</sub>
+  <sub>Specialization: <b>VLSI &amp; Microelectronics</b> | Minor in <b>Internet of Things (IoT)</b> | Kolkata , India</sub>
 </div>
 
 ---
